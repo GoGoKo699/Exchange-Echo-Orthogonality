@@ -117,7 +117,7 @@ The educational anchor is John Watrous’s *The Theory of Quantum Information*. 
 
 **Central question.** What does the trace say about a pair of frames?
 
-**Understanding target.** Use $`\operatorname{Tr}(R_i^\mathsf{T}R_j)=4(q_i\cdot q_j)^2-1`$ and recognize that its minimum is $`-1`$ for orthogonal quaternion rays.
+**Understanding target.** Use $`\mathrm{Tr}(R_i^\mathsf{T}R_j)=4(q_i\cdot q_j)^2-1`$ and recognize that its minimum is $`-1`$ for orthogonal quaternion rays.
 
 **Prerequisites.** [M05](#m05-frames-and-relative-rotations), [M08](#m08-unit-quaternions-and-rays).
 
@@ -263,7 +263,7 @@ The educational anchor is John Watrous’s *The Theory of Quantum Information*. 
 
 **Central question.** How can all pairwise overlaps be summarized?
 
-**Understanding target.** Use $`P=\sum_i q_iq_i^\mathsf{T}`$ and expand $`\operatorname{Tr}(P^2)`$ as a sum of squared inner products. Remove the diagonal contributions to isolate distinct vertices.
+**Understanding target.** Use $`P=\sum_i q_iq_i^\mathsf{T}`$ and expand $`\mathrm{Tr}(P^2)`$ as a sum of squared inner products. Remove the diagonal contributions to isolate distinct vertices.
 
 **Prerequisites.** [M08](#m08-unit-quaternions-and-rays), [M09](#m09-the-trace-of-a-relative-rotation), [M11](#m11-matrix-norms-and-resource-accounting).
 

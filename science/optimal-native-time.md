@@ -11,10 +11,10 @@ P=\sum_{i=1}^n q_iq_i^{\mathsf T},
 \qquad \delta=\left\lVert P-\frac n4I_4\right\rVert_F^2.
 ```
 
-Since $`\operatorname{tr}(P)=n`$, the sum of squared overlaps over ordered distinct pairs is
+Since $`\mathrm{tr}(P)=n`$, the sum of squared overlaps over ordered distinct pairs is
 
 ```math
-\sum_{i\ne j}(q_i\cdot q_j)^2=\operatorname{tr}(P^2)-n
+\sum_{i\ne j}(q_i\cdot q_j)^2=\mathrm{tr}(P^2)-n
 =\frac{n^2}{4}-n+\delta.
 ```
 
@@ -53,7 +53,7 @@ Up to sign, the 24 Clifford quaternion rays have three forms. The $`e_i`$ are th
 | Type | Quaternion rays | Count |
 | --- | --- | ---: |
 | Coordinate | $`e_i`$ | 4 |
-| Two coordinates | $`(e_i\pm e_j)/\sqrt 2`$ for $`i<j`$ | 12 |
+| Two coordinates | $`(e_i\pm e_j)/\sqrt 2`$ for $`i\lt j`$ | 12 |
 | Four coordinates | $`(\pm1,\pm1,\pm1,\pm1)/2`$ modulo sign | 8 |
 
 These are the lifts of the orientation-preserving cube rotations. Identity and coordinate half-turns give the coordinate rays. Quarter-turns about coordinate axes and half-turns about opposite edge midpoints give the two-coordinate rays. The $`120^\circ`$ rotations about body diagonals give the four-coordinate rays.
@@ -72,13 +72,13 @@ The first triple has frame operator $`3/2`$ times the projector onto the span of
 
 For odd $`n`$, the minimum defect is $`3/4`$. To prove the lower bound, set $`M=4P`$ and let $`c`$ be the count of four-coordinate rays. All entries of $`M`$ are integers. If $`c`$ is odd, all twelve off-diagonal entries are odd, so $`\lVert M-nI_4\rVert_F^2\ge12`$. If $`c`$ is even, all entries of $`M`$ are even, and the four diagonal deviations from $`n`$ each contribute at least one to the squared norm. Any nonzero off-diagonal entry contributes at least another eight together with its symmetric partner.
 
-It remains to consider even $`c`$ with all off-diagonal entries zero. For each $`i\ne j`$, let $`b_{ij}`$ count two-coordinate rays supported on $`\{i,j\}`$, and let $`d_{ij}`$ count four-coordinate rays with opposite signs at $`i`$ and $`j`$. Off-diagonal cancellation gives $`b_{ij}\equiv c/2-d_{ij}\pmod{2}`$. If $`a_i`$ is the parity of the number of minus signs in coordinate $`i`$ across the four-coordinate representatives, then $`d_{ij}\equiv a_i+a_j\pmod{2}`$. Hence $`\sum_{j\ne i} b_{ij}\equiv c/2+\sum_j a_j\pmod{2}`$, independent of $`i`$. Each diagonal entry of $`M`$ is $`c+2\sum_{j\ne i}b_{ij}`$ plus a multiple of four from coordinate rays. All four diagonal entries are thus congruent modulo four. A squared defect below twelve would force the four deviations to be $`+1,+1,-1,-1`$ in some order, using $`\operatorname{tr}(M-nI_4)=0`$. These deviations have different residues modulo four. This proves $`16\delta\ge12`$.
+It remains to consider even $`c`$ with all off-diagonal entries zero. For each $`i\ne j`$, let $`b_{ij}`$ count two-coordinate rays supported on $`\{i,j\}`$, and let $`d_{ij}`$ count four-coordinate rays with opposite signs at $`i`$ and $`j`$. Off-diagonal cancellation gives $`b_{ij}\equiv c/2-d_{ij}\pmod{2}`$. If $`a_i`$ is the parity of the number of minus signs in coordinate $`i`$ across the four-coordinate representatives, then $`d_{ij}\equiv a_i+a_j\pmod{2}`$. Hence $`\sum_{j\ne i} b_{ij}\equiv c/2+\sum_j a_j\pmod{2}`$, independent of $`i`$. Each diagonal entry of $`M`$ is $`c+2\sum_{j\ne i}b_{ij}`$ plus a multiple of four from coordinate rays. All four diagonal entries are thus congruent modulo four. A squared defect below twelve would force the four deviations to be $`+1,+1,-1,-1`$ in some order, using $`\mathrm{tr}(M-nI_4)=0`$. These deviations have different residues modulo four. This proves $`16\delta\ge12`$.
 
 For odd $`n\ge5`$, append one Clifford ray $`q`$ to an even tight frame of size $`n-1`$. The resulting defect is $`\lVert qq^{\mathsf T}-I_4/4\rVert_F^2=3/4`$. At $`n=5`$, a schedule assigns one four-coordinate ray to each site in turn and assigns the four coordinate rays to the other sites. An edge has squared overlap $`1/4`$ in two of the five assignments and zero in the other three. The twelve common rotations turn the averaged edge trace $`-3/5`$ into the matrix $`-I_3/5`$.
 
 ## Pauli-only comparison
 
-For Pauli control, the frame operator is diagonal with four nonnegative integer counts summing to $`n`$. The defect is minimized by making the counts differ by at most one. Writing $`n=4m+r`$ for $`0\le r<4`$, this gives
+For Pauli control, the frame operator is diagonal with four nonnegative integer counts summing to $`n`$. The defect is minimized by making the counts differ by at most one. Writing $`n=4m+r`$ for $`0\le r\lt 4`$, this gives
 
 ```math
 \delta_{\rm Pauli}=\frac{r(4-r)}4,

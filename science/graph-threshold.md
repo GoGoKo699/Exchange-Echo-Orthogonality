@@ -15,7 +15,7 @@ Take the 13 rays in $`\mathbb R^3`$ listed below, join orthogonal rays by edges,
 | Rays in the base | Count |
 | --- | ---: |
 | Coordinate axes $`e_i`$ for $`i=1,2,3`$ | 3 |
-| Face diagonals $`(e_i\pm e_j)/\sqrt2`$ for $`1\le i<j\le3`$ | 6 |
+| Face diagonals $`(e_i\pm e_j)/\sqrt2`$ for $`1\le i\lt j\le3`$ | 6 |
 | Body diagonals $`(\pm1,\pm1,\pm1)/\sqrt3`$ modulo sign | 4 |
 
 As quaternions take the apex to $`(1,0,0,0)`$ and embed each base ray $`v`$ as $`(0,v)`$. This gives an orthogonal representation in dimension four. The base contains 24 edges, comprising three among coordinate axes, six from coordinate axes to face diagonals, three between face diagonals of the same support, and twelve from body diagonals to face diagonals. The cone has 37 edges and the quaternion schedule reaches $`3t`$.
@@ -27,7 +27,7 @@ Suppose a Clifford frame reached edge trace $`-1`$ on all 37 edges. Multiply all
 At least one edge of every Clifford frame therefore has trace above $`-1`$. The possible Clifford relative rotation angles are $`0,\pi/2,2\pi/3,\pi`$, so any such edge has trace at least zero. Summing over edges and averaging dwell frames gives $`-111t/T\ge-36`$, hence
 
 ```math
-T_{\mathrm{Clifford}}\ge \frac{37}{12}t>3t.
+T_{\mathrm{Clifford}}\ge \frac{37}{12}t\gt 3t.
 ```
 
 This lower bound applies for any number of Clifford dwell frames and any positive weights. The exact Clifford optimum for the cone remains to be determined.

@@ -7,7 +7,7 @@ H(J)=\sum_{ij\in E}J_{ij}\,\boldsymbol\sigma_i^{\mathsf T}\boldsymbol\sigma_j,
 \qquad \boldsymbol\sigma_i=(X_i,Y_i,Z_i)^{\mathsf T}.
 ```
 
-The real couplings are unknown, independent parameters and may have either sign. The target is evolution under $`-H(J)`$ for time $`t>0`$. The control sequence may depend on the graph. It uses instantaneous local gates, positive native dwell durations and a final local gate that restores the original frame. The resource $`T`$ is the sum of native dwell durations. The model has no ancillary qubits, measurements or control over individual couplings.
+The real couplings are unknown, independent parameters and may have either sign. The target is evolution under $`-H(J)`$ for time $`t\gt 0`$. The control sequence may depend on the graph. It uses instantaneous local gates, positive native dwell durations and a final local gate that restores the original frame. The resource $`T`$ is the sum of native dwell durations. The model has no ancillary qubits, measurements or control over individual couplings.
 
 We compare arbitrary single-qubit rotations with single-qubit Clifford rotations. A Clifford rotation permutes the Pauli axes with signs and preserves orientation. The Pauli-only class uses the identity and half-turns about the coordinate axes.
 
@@ -17,7 +17,7 @@ Let $`U_{i,s}`$ be the cumulative local gate at site $`i`$ in dwell $`s`$, with 
 
 ```math
 \sum_s w_s R_{i,s}^{\mathsf T}R_{j,s}=-\frac{t}{T}I_3,
-\qquad w_s>0,\qquad \sum_s w_s=1.
+\qquad w_s\gt 0,\qquad \sum_s w_s=1.
 ```
 
 This condition follows by comparing the independent coupling coefficients and the Pauli products on each edge. It is sufficient because the displayed equality sets the entire time-integrated generator to $`-tH(J)`$.
@@ -25,13 +25,13 @@ This condition follows by comparing the independent coupling coefficients and th
 Use a unit quaternion $`q_{i,s}\in\mathbb{R}^4`$ to represent $`R_{i,s}`$, with either sign of $`q_{i,s}`$ representing the same rotation. The scalar part of the relative quaternion is $`q_{i,s}\cdot q_{j,s}`$. The relative rotation therefore has trace
 
 ```math
-\operatorname{tr}(R_{i,s}^{\mathsf T}R_{j,s})
+\mathrm{tr}(R_{i,s}^{\mathsf T}R_{j,s})
 =4(q_{i,s}\cdot q_{j,s})^2-1.
 ```
 
 ## Converting edge traces into edge matrices
 
-Use each of the twelve common rotations $`C`$ formed by a cyclic permutation of the three axes and a diagonal sign flip with determinant $`+1`$. Replace a frame $`(R_i)_i`$ by the twelve frames $`(R_i C)_i`$, each with one twelfth of its original dwell. The edge matrix $`M=R_i^{\mathsf T}R_j`$ becomes $`C^{\mathsf T}MC`$. Averaging over the four sign flips removes off-diagonal entries. Averaging over the three cyclic permutations equalizes the diagonal entries, so the new average is $`\operatorname{tr}(M)I_3/3`$ on every edge. The common rotations are Clifford gates. The construction therefore applies to both principal control classes. A Pauli-only frame already has diagonal edge matrices, and the same diagonal symmetrization can be implemented within that class by relabeling the local Pauli axes in the schedule.
+Use each of the twelve common rotations $`C`$ formed by a cyclic permutation of the three axes and a diagonal sign flip with determinant $`+1`$. Replace a frame $`(R_i)_i`$ by the twelve frames $`(R_i C)_i`$, each with one twelfth of its original dwell. The edge matrix $`M=R_i^{\mathsf T}R_j`$ becomes $`C^{\mathsf T}MC`$. Averaging over the four sign flips removes off-diagonal entries. Averaging over the three cyclic permutations equalizes the diagonal entries, so the new average is $`\mathrm{tr}(M)I_3/3`$ on every edge. The common rotations are Clifford gates. The construction therefore applies to both principal control classes. A Pauli-only frame already has diagonal edge matrices, and the same diagonal symmetrization can be implemented within that class by relabeling the local Pauli axes in the schedule.
 
 ## Evolution error
 

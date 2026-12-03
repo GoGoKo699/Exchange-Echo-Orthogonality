@@ -23,3 +23,7 @@ python3 verification/verify.py --schedule simplex-k5 > simplex-k5.json
 ```
 
 Use `clifford-k5` or `yu-oh-cone` for the other examples. The export gives edges indexed from zero, the total native time in units of the target reversal time, and the fraction of that native time allocated to each frame. Each frame gives one $`3\times3`$ adjoint rotation per spin. If $`U_i`$ implements $`R_i`$ by $`U_i\sigma_aU_i^\dagger=\sum_b (R_i)_{ba}\sigma_b`$, the toggled drift has edge matrix $`R_i^{\mathsf T}R_j`$. The frame must be restored at the end of the schedule. The edge coefficients certify the first-order average generator under the pulse model specified in the [model](../science/model.md).
+
+## Reproduce the bounded-speed example
+
+With NumPy installed, run `python3 verification/finite_pulses.py`. The script reports each schedule's round-trip angular path, wall time and operator-norm error against the exact five-spin target. It also evaluates the sufficient analytical error bound using a conservative upper bound on angular path length. The [finite-pulse account](../science/finite-pulses.md) gives the coupling fixture, slew model and proof of the error bound.
