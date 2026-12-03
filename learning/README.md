@@ -1,0 +1,7 @@
+# Learn Exchange Echo Orthogonality
+
+Start with a pair of spins coupled by isotropic exchange. In one dwell interval a local half-turn reverses two Pauli products and preserves the third. Rotate about each of the three coordinate axes for equal durations and the three sign patterns sum to the negative of the original interaction. Three units of native evolution therefore give one unit of reversed evolution to first order. The many-spin problem asks when a common schedule can achieve that same rate on every edge and what changes when the local frames come from the Clifford group. [The exchange model](../science/model.md) · [The graph threshold](../science/graph-threshold.md)
+
+John Watrous's *The Theory of Quantum Information* supplies the operator, norm and symmetry tools used in the argument. The bridge connects particular sections to local rotation matrices, quaternion projectors and the finite averaging step. The 30 milestones follow the problem from a single edge to the sharp complete-graph comparison, the sparse-graph threshold and the resources needed for a finite-time echo. [Reading bridge](ANCHOR_BRIDGE.md) · [Milestone map](MILESTONES.md)
+
+For exact statements and worked schedules, read the complete-graph and graph-threshold proofs. The verifier reproduces the finite frame and graph calculations, and the finite-pulse account specifies the assumptions behind the time and error comparison. [Complete graphs](../science/optimal-native-time.md) · [Finite pulses](../science/finite-pulses.md) · [Reproduction](../verification/README.md)

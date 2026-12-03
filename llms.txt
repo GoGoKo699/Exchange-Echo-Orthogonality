@@ -1,0 +1,22 @@
+# Exchange Echo Orthogonality
+
+> Optimal first-order native evolution time for reversing unknown isotropic Heisenberg exchange with local controls.
+
+## Main reading route
+
+- [Overview](README.md): physical question, sharp native-time results, and verification entry points.
+- [Scientific account](science/README.md): relationship between the complete-array and graph results.
+- [Model](science/model.md): coupling promises, coefficient matrices, closed local frames, and the time resource.
+- [Optimal native time](science/optimal-native-time.md): quaternion frame-potential lower bound, Clifford parity proof, and schedules.
+- [Graph threshold](science/graph-threshold.md): factor-three equivalence, Pauli coloring, and the 14-spin example.
+- [Finite pulses](science/finite-pulses.md): explicit comparison at matched angular speed and an echo-error budget.
+
+## Study and reproduction
+
+- [Learning route](learning/README.md)
+- [Thirty milestones](learning/MILESTONES.md)
+- [Educational anchor](learning/ANCHOR_BRIDGE.md)
+- [Verification](verification/README.md)
+- [Related work](references/RELATED_WORK.md)
+
+The sharp times concern the first-order generator with instantaneous local pulses. Pulse count and wall-clock time are distinct resources. The finite-width comparison concerns the specified schedules and drive model.
